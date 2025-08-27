@@ -1,6 +1,6 @@
 // screens/alt_design.dart
 import 'package:flutter/material.dart';
-import 'package:myapp/InfoCard.dart';
+import 'package:myapp/info_card.dart';
 
 class AltDesignScreen extends StatelessWidget {
   const AltDesignScreen({super.key});
@@ -25,7 +25,7 @@ class AltDesignScreen extends StatelessWidget {
     return Scaffold(
       body: ListView(
         children: dogInfo
-            .map((dog) => InfoCard(
+            .map((dog) => info_card(
                   imageUrl: dog['image']!,
                   description: dog['text']!,
                 ))

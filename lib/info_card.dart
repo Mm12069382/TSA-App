@@ -1,11 +1,12 @@
 // widgets/info_card.dart (or define inside the screen file if preferred)
 import 'package:flutter/material.dart';
 
-class InfoCard extends StatelessWidget {
+// ignore: camel_case_types
+class info_card extends StatelessWidget {
   final String imageUrl;
   final String description;
 
-  const InfoCard({
+  const info_card({
     super.key,
     required this.imageUrl,
     required this.description,
